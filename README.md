@@ -1,4 +1,8 @@
-# Restaurant Order And Bill Splitter
+# Restaurant Order And Bill Splitter (SE307-49)
+
+Name Surname: Ahmet Yusuf Çolak
+
+Number: 250201803
 
 Restoran siparişlerini kişilere göre kaydeder, ortak yemekleri eşit böler, servis ücretini ekler ve kişi başı ödenecek tutarı hesaplayan bir konsol uygulaması.
 
