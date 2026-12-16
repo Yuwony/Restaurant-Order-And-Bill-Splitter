@@ -1,1 +1,23 @@
-# Restaurant-Order-And-Bill-Splitter
+# Restaurant Order And Bill Splitter
+
+Restoran siparişlerini kişilere göre kaydeder, ortak yemekleri eşit böler, servis ücretini ekler ve kişi başı ödenecek tutarı hesaplayan bir konsol uygulaması.
+
+## Özellikler
+
+- Kişi sayısı ve isimlerini girme
+- Menüden yemek seçme ve adet belirleme
+- Bir yemeği tek kişiye, birkaç kişiye ya da herkese atama (ortak yemekler eşit bölünür)
+- Servis ücreti yüzdesi ekleme
+- Kişi başı ve genel toplam hesap özeti
+
+## Çalıştırma
+
+Python 3.8 veya üzeri yeterlidir, ek paket gerekmez.
+
+```bash
+python main.py
+```
+
+## Menüyü Değiştirme
+
+`main.py` dosyasının başındaki `MENU` sözlüğünü düzenleyerek yemekleri ve fiyatları değiştirebilirsiniz.
