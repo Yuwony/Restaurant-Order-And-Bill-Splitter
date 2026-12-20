@@ -4,7 +4,7 @@ Name Surname: Ahmet Yusuf Çolak
 
 Number: 250201803
 
-Restoran siparişlerini kişilere göre kaydeder, ortak yemekleri eşit böler, servis ücretini ekler ve kişi başı ödenecek tutarı hesaplayan bir konsol uygulaması.
+Restoran siparişlerini kişilere göre kaydeden, ortak yemekleri eşit bölen, servis ücretini ekleyen ve kişi başı ödenecek tutarı hesaplayan bir konsol uygulaması.
 
 ## Özellikler
 
